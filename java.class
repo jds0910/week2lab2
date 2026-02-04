@@ -1,0 +1,133 @@
+import java.util.Scanner;
+
+public class Lab2 {
+    static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        //problem 1
+//        System.out.println("enter the amount of  cappuccinos: ");
+//        float cappamount = input.nextFloat();
+//        System.out.println("enter the amount of  muffins: ");
+//        float muffins = input.nextFloat();
+//        double total = (float) (muffins*3+cappamount*4.5);
+//        total = total * 1.08+5;
+//        System.out.printf("%.2f %n total: ", total);
+
+        //problem 2
+//        double distance = 570;
+//        double fuel = distance/100*8.5;
+//        double price = fuel * 12500;
+//        System.out.println("Distance: " + distance + " km");
+//        System.out.println("Fuel needed: " + fuel + " Liters");
+//        System.out.println("total cost: " + (int)price/1000+"," + (int)price%1000 + " UZS");
+        //problem 3
+//        int s = input.nextInt();
+//        int h = (int)s/3600;
+//        int m = (int)(s-h*3600)/60;
+//
+//        s = s-3600*h-60*m;
+//        System.out.println(h+" hours, " + m + " minutes, " + s + " seconds");
+
+        //problem 4
+//        int age = input.nextInt();
+//        int price =0;
+//        if (age <0 && age > 120){
+//            System.out.println("invalid input");
+//        }
+//        else if (age < 13) {
+//            price = 7;
+//            System.out.println(price + "$");
+//        }
+//
+//        else if(age < 18) {
+//            price = 10;
+//            System.out.println(price + "$");
+//        }
+//        else if(age  < 65) {
+//            price = 15;
+//            System.out.println(price + "$");
+//        }
+//
+//        else {
+//
+//            price = 10;
+//            System.out.println(price + "$");
+//        }
+        //problem 5
+//        int year = input.nextInt();
+//        if((year % 4 == 0 && year % 100 != 0) || year %400 == 0) {
+//            System.out.println(year + " is a Leap year");
+//        }
+//        else {
+//            System.out.println(year + " is not a Leap year");
+//        }
+
+        //problem 6
+//        double weight = input.nextDouble();
+//        double price = 0;
+//        if (weight < 0) {
+//            System.out.println("invalid input!");
+//        }
+//        else if(weight <= 10) {
+//            price = 10;
+//            System.out.println("Shipping cost " + price + "$");
+//        }
+//        else {
+//            price = 10+(weight-10)*2;
+//            System.out.printf("Shipping cost %.2f " , price , "$");
+//        }
+
+        //problem 7
+//        int pin = 8848;
+//        int userinput = input.nextInt();
+//        int attempts = 3;
+//        while(pin != userinput) {
+//            attempts--;
+//            if(attempts == 0) {
+//                System.out.println("Account locked");
+//                break;
+//            }
+//            System.out.println("Try again");
+//            userinput = input.nextInt();
+//
+//        }
+//        if(attempts !=0) {
+//            System.out.println("Access Granted");
+//        }
+
+        //problem 8
+//        double popcontrol = 100000;
+//        double population = popcontrol;
+//        int year = 0;
+//        while(population < 2*popcontrol) {
+//            year++;
+//            population*=1.05;
+//
+//        }
+//        System.out.println("it will take " + year + " years to double.");
+        //problem 9
+//        int fizzbuzz = (int)(Math.random()*50);
+//
+//        if(fizzbuzz % 3 ==0) {
+//            if(fizzbuzz % 5 == 0) {
+//                System.out.println(fizzbuzz + " fizzbuzz");
+//            }
+//            else {
+//                System.out.println(fizzbuzz + " Fizz");
+//            }
+//
+//        } else if (fizzbuzz % 5 == 0) {
+//            System.out.println(fizzbuzz + " Buzz");
+//        }
+//        else {
+//            System.out.println(fizzbuzz);
+//        }
+        //problem 10
+        double balance = 1000;
+        int years = input.nextInt();
+        for (int i = 0; i<years; i++) {
+            balance = balance + balance*0.05;
+            System.out.println("Year " + (i+1) + ": $" + balance);
+        }
+
+    }
+}
